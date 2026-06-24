@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rishika Pratap Jagdale | B.Tech CSE AI Portfolio</title>
+  <meta name="description"
+    content="Artificial Intelligence undergraduate passionate about building intelligent systems that solve real-world problems.">
+
+  <!-- Google Fonts: Outfit (headings) & Plus Jakarta Sans (body text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap"
+    rel="stylesheet">
+
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Custom Cursor Elements (Tactile Shadow Cursor) -->
+  <div class="custom-cursor" id="custom-cursor"></div>
+  <div class="custom-cursor-glow" id="custom-cursor-glow"></div>
+
+  <!-- Background Canvas: Drifting Paper Flakes -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Navigation Header (Embossed Paper Strip) -->
+  <header class="navbar">
+    <div class="logo">
+      <span class="logo-paper">&nbsp♡&nbsp</span>
+      <span class="logo-crease"></span>
+    </div>
+    <nav class="nav-links">
+      <a href="#hero" class="nav-link"><span class="nav-label">I. Profile</span></a>
+      <a href="#about" class="nav-link"><span class="nav-label">II. About</span></a>
+      <a href="#skills" class="nav-link"><span class="nav-label">III. Stack</span></a>
+      <a href="#projects" class="nav-link"><span class="nav-label">IV. Projects</span></a>
+    </nav>
+    <div class="mobile-menu-btn" id="mobile-menu-btn">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="hero-layout">
+        <!-- Left: Papercraft Typography Panel -->
+        <div class="hero-content floating-element" data-parallax-speed="0.08">
+          <h3>Hi,I'm</h3> <br>
+          <h1 class="hero-title">
+            <span class="terracotta-text">Rishika Jagdale</span>
+          </h1>
+          <p class="hero-subheadline">
+            I enjoy exploring Machine Learning, Computer Vision, Data Analytics, and Generative AI while turning ideas
+            into practical applications.
+          </p>
+          <div class="hero-college-tag">
+            <i class="fa-solid fa-building-columns"></i> Mar Baselios College of Engineering and Technology
+          </div>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary"><span class="btn-text">Projects</span> <i
+                class="fa-solid fa-folder-open"></i></a>
+            <a href="https://github.com" class="btn btn-secondary" target="_blank"><span class="btn-text">GitHub</span>
+              <i class="fa-brands fa-github"></i></a>
+          </div>
+        </div>
+
+        <!-- Right: 3D Origami Canvas Rig Frame -->
+        <div class="hero-canvas-area floating-element" data-parallax-speed="-0.06">
+          <div class="paper-frame">
+            <div class="canvas-mount">
+              <canvas id="rig-canvas"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section (Cozy Unfolding Folded Page) -->
+    <section id="about" class="about-section">
+      <div class="about-card card-shadow floating-element" data-parallax-speed="0.04">
+        <div class="paper-texture"></div>
+        <div class="card-inner">
+          <span class="section-index"></span>
+          <h2 class="section-title">About Me</h2>
+          <div class="accent-shadow"></div>
+
+          <!-- Small papercraft bowl with chopsticks -->
+          <div class="about-decor-bowl">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+              <!-- Steam waves -->
+              <path d="M42 28 C45 20 38 15 42 8" stroke="#EADCC9" stroke-width="1.5" fill="none" stroke-linecap="round"
+                opacity="0.5" />
+              <path d="M50 28 C53 20 46 15 50 8" stroke="#EADCC9" stroke-width="1.5" fill="none" stroke-linecap="round"
+                opacity="0.5" />
+              <path d="M58 28 C61 20 54 15 58 8" stroke="#EADCC9" stroke-width="1.5" fill="none" stroke-linecap="round"
+                opacity="0.5" />
+
+              <!-- Chopsticks -->
+              <line x1="22" y1="45" x2="72" y2="10" stroke="#F3EDE2" stroke-width="3" stroke-linecap="round"
+                filter="drop-shadow(2px 2px 2px rgba(0,0,0,0.4))" />
+              <line x1="30" y1="45" x2="80" y2="13" stroke="#F3EDE2" stroke-width="3" stroke-linecap="round"
+                filter="drop-shadow(2px 2px 2px rgba(0,0,0,0.4))" />
+
+              <!-- Noodles peek -->
+              <path d="M28 45 Q50 36 72 45" stroke="#EADCC9" stroke-width="4" fill="none" stroke-linecap="round" />
+              <path d="M34 45 Q50 38 66 45" stroke="#2B2A27" stroke-width="2" fill="none" stroke-linecap="round" />
+
+              <!-- Bowl Body -->
+              <path d="M25 45 C25 45 23 75 50 75 C77 75 75 45 75 45 Z" fill="#D36B50"
+                filter="drop-shadow(0 4px 6px rgba(0,0,0,0.4))" />
+
+              <!-- Bowl Base -->
+              <path d="M40 75 L60 75 L57 80 L43 80 Z" fill="#EADCC9" />
+
+              <!-- Bowl Rim -->
+              <ellipse cx="50" cy="45" rx="25" ry="3.5" fill="#EADCC9" />
+              <ellipse cx="50" cy="45" rx="23" ry="2.5" fill="#2B2A27" />
+            </svg>
+          </div>
+
+          <div class="about-layout-single">
+            <div class="about-text-full">
+              <p>
+                I'm an AI enthusiast, curious learner, and aspiring developer with a passion for exploring how
+                technology can solve real-world problems. I enjoy working on projects involving Artificial Intelligence,
+                Machine Learning, Data Analytics, and software development, always looking for opportunities to learn
+                and grow through hands-on experience.
+              </p>
+              <p>
+                I love turning ideas into practical solutions and challenging myself with new technologies and creative
+                projects. Beyond tech, I enjoy discovering great food, exploring new experiences, and finding
+                inspiration in everyday moments. I believe that curiosity, continuous learning, and a positive mindset
+                are the driving forces behind both personal and professional growth.
+              </p>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- What I Do Section (Tactile cardboard foldout grid) -->
+    <section class="what-i-do-section">
+      <div class="section-header">
+        <div class="section-index"></div>
+        <h2 class="section-title">What I Do</h2>
+        <div class="accent-shadow"></div>
+      </div>
+
+      <div class="capability-grid">
+        <div class="capability-item card-shadow">
+          <div class="cap-header">
+            <span class="cap-num">01</span>
+            <i class="fa-solid fa-brain cap-icon"></i>
+          </div>
+          <h4>Artificial Intelligence &amp; Machine Learning</h4>
+        </div>
+        <div class="capability-item card-shadow">
+          <div class="cap-header">
+            <span class="cap-num">02</span>
+            <i class="fa-solid fa-chart-pie cap-icon"></i>
+          </div>
+          <h4>Data Analysis &amp; Visualization</h4>
+        </div>
+        <div class="capability-item card-shadow">
+          <div class="cap-header">
+            <span class="cap-num">03</span>
+            <i class="fa-solid fa-eye cap-icon"></i>
+          </div>
+          <h4>Natural Language Processing Applications</h4>
+        </div>
+        <div class="capability-item card-shadow">
+          <div class="cap-header">
+            <span class="cap-num">04</span>
+            <i class="fa-solid fa-comments cap-icon"></i>
+          </div>
+          <h4>Large Language Models &amp; Prompt Eng.</h4>
+        </div>
+        <div class="capability-item card-shadow">
+          <div class="cap-header">
+            <span class="cap-num">05</span>
+            <i class="fa-solid fa-mobile-screen cap-icon"></i>
+          </div>
+          <h4>Software Development</h4>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Skills Section (Stacked, textured paper cards) -->
+    <section id="skills" class="skills-section">
+      <div class="section-header">
+        <div class="section-index"></div>
+        <h2 class="section-title">Stacked Skills</h2>
+        <div class="accent-shadow"></div>
+      </div>
+
+      <div class="skills-stack-grid">
+        <!-- Stack Card 1: Programming -->
+        <div class="skills-card card-shadow floating-element" data-parallax-speed="0.05">
+          <div class="paper-texture"></div>
+          <div class="card-inner">
+            <div class="skills-category">
+              <i class="fa-solid fa-code category-icon"></i>
+              <span>Programming</span>
+            </div>
+            <div class="skills-flex">
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">Java</span>
+              <span class="skill-tag">C</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stack Card 2: App & Web Dev -->
+        <div class="skills-card card-shadow floating-element" data-parallax-speed="-0.03">
+          <div class="paper-texture"></div>
+          <div class="card-inner">
+            <div class="skills-category">
+              <i class="fa-solid fa-network-wired category-icon"></i>
+              <span>App &amp; Web Dev</span>
+            </div>
+            <div class="skills-flex">
+              <span class="skill-tag">Flutter</span>
+              <span class="skill-tag">HTML</span>
+              <span class="skill-tag">CSS</span>
+              <span class="skill-tag">MongoDB</span>
+              <span class="skill-tag">PostgreSQL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stack Card 3: AI & ML -->
+        <div class="skills-card card-shadow floating-element" data-parallax-speed="0.07">
+          <div class="paper-texture"></div>
+          <div class="card-inner">
+            <div class="skills-category">
+              <i class="fa-solid fa-robot category-icon"></i>
+              <span>AI &amp; ML</span>
+            </div>
+            <div class="skills-flex">
+              <span class="skill-tag">Machine Learning</span>
+              <span class="skill-tag">Neural Networks</span>
+              <span class="skill-tag">Computer Vision</span>
+              <span class="skill-tag">Prompt Engineering</span>
+              <span class="skill-tag">LLMs</span>
+              <span class="skill-tag">Fine-Tuning</span>
+              <span class="skill-tag">RAG</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stack Card 4: Tools -->
+        <div class="skills-card card-shadow floating-element" data-parallax-speed="0.03">
+          <div class="paper-texture"></div>
+          <div class="card-inner">
+            <div class="skills-category">
+              <i class="fa-solid fa-screwdriver-wrench category-icon"></i>
+              <span>Tools</span>
+            </div>
+            <div class="skills-flex">
+              <span class="skill-tag">Git</span>
+              <span class="skill-tag">GitHub</span>
+              <span class="skill-tag">VS Code</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section (Thick 3D cards elevating on hover) -->
+    <section id="projects" class="projects-section">
+      <div class="section-header">
+        <div class="section-index"></div>
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="accent-shadow"></div>
+      </div>
+
+      <div class="projects-container">
+        <!-- Project 1: Sign Language -->
+        <article class="project-card card-shadow floating-element" data-parallax-speed="0.02">
+          <div class="paper-texture"></div>
+          <div class="card-inner">
+            <div class="project-visual-mount">
+              <canvas id="homophily-canvas" class="project-canvas"></canvas>
+              <div class="visual-label"></div>
+            </div>
+            <div class="project-info">
+              <span class="project-index">LOG.01</span>
+              <h3 class="project-title">AARO – Dynamic Sign Language Interpreter with Text-to-Speech</h3>
+              <p class="project-desc">
+                An AI-powered accessibility solution that recognizes dynamic sign language gestures and converts them
+                into text and speech. Built to improve communication and accessibility for hearing- and speech-impaired
+                individuals.
+              </p>
+              <div class="project-tech">
+                <span class="tech-badge">Python</span>
+                <span class="tech-badge">Computer Vision</span>
+                <span class="tech-badge">ML</span>
+                <span class="tech-badge">TTS</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: Gold Price Analysis -->
+        <article class="project-card card-shadow floating-element" data-parallax-speed="0.02">
+          <div class="paper-texture"></div>
+          <div class="card-inner">
+            <div class="project-visual-mount">
+              <canvas id="papercraft-canvas" class="project-canvas"></canvas>
+              <div class="visual-label"></div>
+            </div>
+            <div class="project-info">
+              <span class="project-index">LOG.02</span>
+              <h3 class="project-title">Gold Price Data Analysis</h3>
+              <p class="project-desc">
+                A data analytics project focused on identifying trends and patterns in historical gold prices using
+                Python and visualization techniques. The project demonstrates exploratory data analysis and insight
+                generation from real-world datasets.
+              </p>
+              <div class="project-tech">
+                <span class="tech-badge">Python</span>
+                <span class="tech-badge">Pandas</span>
+                <span class="tech-badge">Matplotlib</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: Roam Travel App -->
+        <article class="project-card card-shadow floating-element" data-parallax-speed="0.02">
+          <div class="paper-texture"></div>
+          <div class="card-inner">
+            <div class="project-visual-mount">
+              <canvas id="vision-canvas" class="project-canvas"></canvas>
+              <div class="visual-label"></div>
+            </div>
+            <div class="project-info">
+              <span class="project-index">LOG.03</span>
+              <h3 class="project-title">Roam App</h3>
+              <p class="project-desc">
+                A travel and exploration application designed to help users discover destinations and organize trips
+                efficiently through a simple and intuitive user experience.
+              </p>
+              <div class="project-tech">
+                <span class="tech-badge">Flutter</span>
+                <span class="tech-badge">MongoDB</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Achievements & Certifications (Embossed paper tags) 
+    <section class="achievements-section">
+      <div class="section-header">
+        <div class="section-index">V // MILESTONES</div>
+        <h2 class="section-title">Achievements &amp; Certifications</h2>
+        <div class="accent-shadow"></div>
+      </div>
+
+      <div class="tags-container">
+        <div class="embossed-tag floating-element" data-parallax-speed="0.02">
+          <span class="tag-crease"></span>
+          <i class="fa-solid fa-award tag-icon"></i>
+          <span class="tag-text">IBM SkillBuild Certification</span>
+        </div>
+        <div class="embossed-tag floating-element" data-parallax-speed="-0.02">
+          <span class="tag-crease"></span>
+          <i class="fa-solid fa-circle-check tag-icon"></i>
+          <span class="tag-text">Gained practical experience in Computer Vision, Data Analysis, and LLM-based applications.</span>
+        </div>
+      </div>
+    </section>-->
+
+    <!-- My Vision Section (Folded Paper Card) -->
+    <section class="vision-section">
+      <div class="vision-card card-shadow floating-element" data-parallax-speed="0.04">
+        <div class="paper-texture"></div>
+        <div class="card-inner">
+          <span class="section-index"></span>
+          <h2 class="section-title">My Vision</h2>
+          <div class="accent-shadow"></div>
+          <p class="vision-text">
+            "I aspire to contribute to the future of Artificial Intelligence by building solutions that are innovative,
+            ethical, and impactful. My goal is to continuously learn, collaborate, and create technology that makes a
+            positive difference in people's lives."
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Envelope Download -->
+    <section class="contact-section">
+      <div class="envelope-cta card-shadow floating-element" data-parallax-speed="0.03">
+        <div class="paper-texture"></div>
+        <h2 class="cta-title">Let's fold the future together</h2>
+        <p class="cta-desc">
+          "Learning, building, and exploring the future of AI—one project at a time."
+        </p>
+
+        <!-- Folded Envelope Resume Button -->
+        <div class="envelope-wrapper">
+          <a href="resume.pdf" class="envelope-button btn-magnet" download>
+            <div class="envelope-back"></div>
+            <div class="envelope-letter">
+              <i class="fa-solid fa-file-pdf"></i>
+              <span>DOWNLOAD RESUME</span>
+            </div>
+            <div class="envelope-flap"></div>
+            <div class="envelope-front"></div>
+          </a>
+        </div>
+
+        <!-- Embossed Buttons for Socials & Location -->
+        <div class="contact-details-grid">
+          <div class="location-tag"><i class="fa-solid fa-location-dot"></i> Thiruvananthapuram, Kerala, India</div>
+        </div>
+
+        <div class="social-tags">
+          <a href="mailto:rishika.p.j@example.com" class="social-tag"><i class="fa-regular fa-envelope"></i> Email</a>
+          <a href="https://linkedin.com" class="social-tag" target="_blank"><i class="fa-brands fa-linkedin-in"></i>
+            LinkedIn</a>
+          <a href="https://github.com" class="social-tag" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+        </div>
+      </div>
+
+      <div class="footer-note">
+        &copy; 2026 Rishika Pratap Jagdale. Structural fold vector. All rights creased.
+      </div>
+    </section>
+
+  </main>
+
+  <!-- JavaScript Entry Point -->
+  <script src="app.js"></script>
+</body>
+
+</html>
